@@ -1,0 +1,390 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\IPI\\ProjetDotnet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\articles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\articles\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\articles\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\articles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\articles\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\articles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\articles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\articles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\articles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\adminuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\adminuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\data\\migrations\\20251212125354_bloginitt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\data\\migrations\\20251212125354_bloginitt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\data\\migrations\\20251210105301_bloginit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\data\\migrations\\20251210105301_bloginit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\commentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\commentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\mvcwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\mvcwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\models\\voiture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\models\\voiture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|c:\\ipi\\projetdotnet\\mvcwebapp\\controllers\\voiturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9299F41-654D-43F3-9E47-4E1877EF1A81}|MVCWebApp\\MVCWebApp.csproj|solutionrelative:mvcwebapp\\controllers\\voiturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Articles\\Delete.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Delete.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Articles\\Delete.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T15:33:48.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Articles\\Edit.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Edit.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Articles\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T14:42:18.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T14:39:53.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Articles\\Index.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Index.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Articles\\Index.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T14:06:30.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Articles\\Create.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Create.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Articles\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T13:19:32.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Articles\\Details.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Articles\\Details.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Articles\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T12:24:32.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T14:48:52.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "MVCWebApp\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T14:28:03.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCWebApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCWebApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T10:13:57.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminUserViewModel.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\AdminUserViewModel.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\AdminUserViewModel.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\AdminUserViewModel.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\AdminUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T15:27:53.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:22:18.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251210105301_BlogInit.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\Migrations\\20251210105301_BlogInit.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Data\\Migrations\\20251210105301_BlogInit.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\Migrations\\20251210105301_BlogInit.cs",
+              "RelativeToolTip": "MVCWebApp\\Data\\Migrations\\20251210105301_BlogInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:53:01.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "MVCWebApp\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAqwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:21:29.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Program.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Program.cs",
+              "RelativeToolTip": "MVCWebApp\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAASwA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:18:37.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251212125354_BlogInitt.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\Migrations\\20251212125354_BlogInitt.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Data\\Migrations\\20251212125354_BlogInitt.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\Migrations\\20251212125354_BlogInitt.cs",
+              "RelativeToolTip": "MVCWebApp\\Data\\Migrations\\20251212125354_BlogInitt.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T13:00:04.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\Article.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Article.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:21:29.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MVCWebApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:31:35.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Commentaire.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Commentaire.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\Commentaire.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Commentaire.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\Commentaire.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T10:21:40.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\Utilisateur.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:14:16.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "VoituresController.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\VoituresController.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Controllers\\VoituresController.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Controllers\\VoituresController.cs",
+              "RelativeToolTip": "MVCWebApp\\Controllers\\VoituresController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:47:01.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MVCWebApp.csproj",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\MVCWebApp.csproj",
+              "RelativeDocumentMoniker": "MVCWebApp\\MVCWebApp.csproj",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\MVCWebApp.csproj",
+              "RelativeToolTip": "MVCWebApp\\MVCWebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T14:41:13.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Voiture.cs",
+              "DocumentMoniker": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Voiture.cs",
+              "RelativeDocumentMoniker": "MVCWebApp\\Models\\Voiture.cs",
+              "ToolTip": "C:\\IPI\\ProjetDotnet\\MVCWebApp\\Models\\Voiture.cs",
+              "RelativeToolTip": "MVCWebApp\\Models\\Voiture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:11:04.303Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

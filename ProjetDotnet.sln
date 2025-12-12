@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11222.15 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjetDotnet", "ProjetDotnet\ProjetDotnet.csproj", "{7C653D88-6A61-40D3-990F-C2B28D68F28F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVCWebApp", "MVCWebApp\MVCWebApp.csproj", "{C9299F41-654D-43F3-9E47-4E1877EF1A81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C653D88-6A61-40D3-990F-C2B28D68F28F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C653D88-6A61-40D3-990F-C2B28D68F28F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C653D88-6A61-40D3-990F-C2B28D68F28F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C653D88-6A61-40D3-990F-C2B28D68F28F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9299F41-654D-43F3-9E47-4E1877EF1A81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9299F41-654D-43F3-9E47-4E1877EF1A81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9299F41-654D-43F3-9E47-4E1877EF1A81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9299F41-654D-43F3-9E47-4E1877EF1A81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05EC7FD1-9C80-4D2B-A89E-60CCE941E0F3}
+	EndGlobalSection
+EndGlobal

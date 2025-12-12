@@ -1,0 +1,64 @@
+@model IEnumerable<MVCWebApp.Models.AdminUserViewModel>
+
+@{
+    ViewData["Title"] = "Administration - Utilisateurs";
+}
+
+<h1>Administration — Utilisateurs</h1>
+
+<p>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Retour</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nom d'utilisateur</th>
+            <th>Email</th>
+            <th>Rôles</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var u in Model)
+{
+        <tr>
+            <td>@(u.UserName ?? "(aucun)")</td>
+            <td>@(u.Email ?? "(aucun)")</td>
+            <td>
+                @if (u.Roles?.Any() == true)
+                {
+                    @foreach (var r in u.Roles)
+                    {
+                        <span class="badge bg-info text-dark me-1">@r</span>
+                    }
+                }
+                else
+                {
+                    <span class="text-muted">(aucun)</span>
+                }
+            </td>
+            <td>
+                @if (!(u.Roles?.Contains("Admin") ?? false))
+                {
+                    <form asp-controller="Admin" asp-action="AddRole" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <input type="hidden" name="role" value="Admin" />
+                        <button type="submit" class="btn btn-sm btn-outline-success">Promouvoir en Admin</button>
+                    </form>
+                }
+                else
+                {
+                    <form asp-controller="Admin" asp-action="RemoveRole" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="userId" value="@u.Id" />
+                        <input type="hidden" name="role" value="Admin" />
+                        <button type="submit" class="btn btn-sm btn-outline-danger">Retirer le rôle Admin</button>
+                    </form>
+                }
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
